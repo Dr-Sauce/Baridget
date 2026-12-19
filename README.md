@@ -4,7 +4,8 @@ AltWidget for BariStore
 Only shows remaining days for LiveContainer (installed via BariStore).
 
 <img width="120" alt="IMG_3324" src="https://github.com/user-attachments/assets/553c0427-8bc4-4305-9bd9-1901d956571f" />
-<img width="120" alt="Screenshot 2026-12-19 at 1 22 14 pm" src="https://github.com/user-attachments/assets/1541e5d9-1b9c-4ddf-ba81-3936012bf265" />
+<img width="120" alt="Screenshot 2026-12-19 at 1 22 14 pm" src="https://github.com/user-attachments/assets/28236ee6-0303-4c11-8822-262eee3776a6" />
+
 
 
 # Install
