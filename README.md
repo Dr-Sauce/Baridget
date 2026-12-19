@@ -14,3 +14,7 @@ Only shows remaining days for LiveContainer (installed via BariStore).
 5. Press **Add Shortcut**. Run shortcut and [set automation](https://support.apple.com/en-gb/guide/shortcuts/apdfbdbd7123/ios), so the shortcut runs once a day.
 6. Go to homescreen. Long press background. Press `Edit` → `Add Widget` → `Scriptable` → `Add Widget`. Long press **Scriptable** widget → `Edit Widget` → Set `Script` to `Baridget`.
 7. Go to homescreen. Enjoy.
+
+# How it works
+Baridget (Shortcut): Obtains data from A-shell. (Must run via automation)
+Scriptable: Receives the data and shows the remaining days in the widget.
