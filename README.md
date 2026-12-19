@@ -4,7 +4,8 @@ AltWidget for BariStore
 Only shows remaining days for LiveContainer (installed via BariStore).
 
 <img width="120" alt="IMG_3324" src="https://github.com/user-attachments/assets/553c0427-8bc4-4305-9bd9-1901d956571f" />
-<img width="120" alt="Screenshot 2026-12-19 at 11 04 43 am" src="https://github.com/user-attachments/assets/4702a5ea-c021-41e8-b283-e3abd59d5a0a" />
+<img width="120" alt="Screenshot 2026-12-19 at 1 22 14 pm" src="https://github.com/user-attachments/assets/1541e5d9-1b9c-4ddf-ba81-3936012bf265" />
+
 
 # Install
 1. [Get](https://apps.apple.com/us/app/scriptable/id1405459188) **Scriptable**.
