@@ -16,5 +16,6 @@ Only shows remaining days for LiveContainer (installed via BariStore).
 7. Go to homescreen. Enjoy.
 
 # How it works
-Baridget (Shortcut): Obtains data from A-shell. (Must run via automation)
-Scriptable: Receives the data and shows the remaining days in the widget.
+**Baridget (Shortcut):** Obtains data from A-shell. (Must run daily via automation)
+
+**Scriptable:** Receives the data and shows the remaining days in the widget.
