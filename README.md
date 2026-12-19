@@ -1,0 +1,2 @@
+# Baridget
+AltWidget for BariStore
