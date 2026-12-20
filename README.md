@@ -1,8 +1,6 @@
 # Baridget
 AltWidget for BariStore
 
-Only shows remaining days for LiveContainer (installed via BariStore).
-
 <img width="100" alt="53203608-C7CD-415E-83E6-19569AEB7D9A" src="https://github.com/user-attachments/assets/9b11b51b-68d5-41cb-82dd-1145482cdc94" />
 <img width="100” alt="Screenshot 2026-12-19 at 1 22 14 pm" src="https://github.com/user-attachments/assets/28236ee6-0303-4c11-8822-262eee3776a6" />
 <img width="100" alt="IMG_3324" src="https://github.com/user-attachments/assets/553c0427-8bc4-4305-9bd9-1901d956571f" />
